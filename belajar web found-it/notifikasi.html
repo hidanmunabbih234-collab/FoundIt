@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notifikasi – Found It</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="logo">
+        <span class="logo-mark">FI</span>
+        <div class="logo-text">
+          <span class="logo-title">Found It</span>
+          <span class="logo-subtitle">Smart Campus Lost &amp; Found</span>
+        </div>
+      </div>
+
+      <!-- ⭐ NAVBAR SESUAI REVISI -->
+      <nav class="nav">
+        <a href="index.html">Beranda</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="notifikasi.html" class="active">Notifikasi</a>
+        <a href="profile page.html">Profil</a>
+      </nav>
+    </header>
+
+    <!-- NOTIFIKASI -->
+    <main class="notif-main">
+      <section class="notif-card">
+
+        <!-- HEADER NOTIF -->
+        <header class="notif-header">
+          <div>
+            <h1 class="notif-title">Notifikasi</h1>
+            <p class="notif-subtitle">
+              Lihat notifikasi <strong>auto-matching</strong> dan riwayat status
+              laporan terkait barang hilang &amp; ditemukan.
+            </p>
+          </div>
+          <div class="notif-actions">
+            <button class="btn btn-light notif-mark-read">
+              Tandai semua sudah dibaca
+            </button>
+          </div>
+        </header>
+
+        <!-- BAGIAN 1: NOTIF AUTO-MATCHING -->
+        <section class="notif-section">
+          <div class="notif-section-header">
+            <h2 class="notif-section-title">Notifikasi auto-matching aktif</h2>
+            <p class="notif-section-desc">
+              Sistem menemukan kemungkinan kecocokan antara laporan barang hilang
+              dan barang ditemukan.
+            </p>
+          </div>
+
+          <div class="notif-list">
+
+            <!-- Notif 1 -->
+            <article class="notif-item notif-item-highlight">
+              <div class="notif-icon-box">
+                <span class="notif-icon">⚡</span>
+              </div>
+
+              <div class="notif-content">
+                <p class="notif-label">Auto-matching</p>
+
+                <p class="notif-text">
+                  Barang <a href="detailbarang.html"><strong>Dompet Hitam</strong></a> yang kamu laporkan hilang
+                  cocok dengan laporan barang ditemukan di
+                  <strong>Pos Satpam Utama</strong>.
+                </p>
+
+                <p class="notif-meta">
+                  5 menit yang lalu • Lobi Perpustakaan
+                </p>
+              </div>
+
+              <div class="notif-cta">
+                <a href="detailbarang.html" class="notif-link">Lihat detail</a>
+                <a href="chat.html" class="btn btn-light btn-small-notif">💬 Buka chat</a>
+              </div>
+            </article>
+
+            <!-- Notif 2 -->
+            <article class="notif-item notif-item-highlight">
+              <div class="notif-icon-box">
+                <span class="notif-icon">⚡</span>
+              </div>
+
+              <div class="notif-content">
+                <p class="notif-label">Auto-matching</p>
+
+                <p class="notif-text">
+                  Sistem menemukan kecocokan untuk laporan
+                  <a href="detailbarang.html"><strong>Earphone Merah</strong></a>
+                  di area <strong>Kantin Tengah</strong>.
+                </p>
+
+                <p class="notif-meta">
+                  20 menit yang lalu • Kantin Tengah
+                </p>
+              </div>
+
+              <div class="notif-cta">
+                <a href="detailbarang.html" class="notif-link">Lihat detail</a>
+                <a href="chat.html" class="btn btn-light btn-small-notif">💬 Buka chat</a>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- BAGIAN 2: RIWAYAT NOTIFIKASI -->
+        <section class="notif-section">
+          <div class="notif-section-header notif-section-header-inline">
+            <div>
+              <h2 class="notif-section-title">Riwayat notifikasi</h2>
+              <p class="notif-section-desc">
+                Daftar notifikasi yang sudah kamu terima sebelumnya.
+              </p>
+            </div>
+
+            <div class="notif-filters">
+              <select>
+                <option>Semua jenis</option>
+                <option>Auto-matching</option>
+                <option>Status laporan</option>
+                <option>Chat</option>
+              </select>
+
+              <select>
+                <option>7 hari terakhir</option>
+                <option>30 hari terakhir</option>
+                <option>Semua waktu</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="notif-history-list">
+
+            <!-- Riwayat 1 -->
+            <article class="notif-history-item">
+              <div class="notif-history-main">
+                <p class="notif-history-type">Status laporan</p>
+                <p class="notif-history-text">
+                  Laporan <a href="detailbarang.html"><strong>“Kartu KTM”</strong></a> telah ditandai sebagai
+                  <strong>“Sudah kembali ke pemilik”</strong>.
+                </p>
+              </div>
+
+              <div class="notif-history-meta">
+                <p class="notif-history-time">10 Mar 2025 • 16:45</p>
+                <p class="notif-history-extra">Barang hilang • Dokumen</p>
+              </div>
+            </article>
+
+            <!-- Riwayat 2 -->
+            <article class="notif-history-item">
+              <div class="notif-history-main">
+                <p class="notif-history-type">Chat</p>
+                <p class="notif-history-text">
+                  Ada pesan baru terkait barang
+                  <a href="chat.html"><strong>“Earphone Merah”</strong></a>.
+                </p>
+              </div>
+
+              <div class="notif-history-meta">
+                <p class="notif-history-time">09 Mar 2025 • 19:10</p>
+                <p class="notif-history-extra">Klik untuk buka chat</p>
+              </div>
+            </article>
+
+            <!-- Riwayat 3 -->
+            <article class="notif-history-item">
+              <div class="notif-history-main">
+                <p class="notif-history-type">Auto-matching</p>
+                <p class="notif-history-text">
+                  Sistem mencoba mencocokkan laporan
+                  <strong>“Tas Kain Biru”</strong>,
+                  namun belum ditemukan barang yang cocok.
+                </p>
+              </div>
+
+              <div class="notif-history-meta">
+                <p class="notif-history-time">08 Mar 2025 • 11:22</p>
+                <p class="notif-history-extra">Tetap dipantau oleh sistem</p>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>

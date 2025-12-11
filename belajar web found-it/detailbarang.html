@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Barang – Found It</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="logo">
+        <span class="logo-mark">FI</span>
+        <div class="logo-text">
+          <span class="logo-title">Found It</span>
+          <span class="logo-subtitle">Smart Campus Lost &amp; Found</span>
+        </div>
+      </div>
+
+      <!-- ⭐ NAVBAR SUDAH DIBENARKAN -->
+      <nav class="nav">
+        <a href="index.html">Beranda</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="lapor.html">Laporkan Barang</a>
+        <a href="notifikasi.html">Notifikasi</a>
+        <a href="profile page.html">Profil</a>
+      </nav>
+    </header>
+
+    <!-- DETAIL BARANG -->
+    <main class="detail-main">
+      <section class="detail-card">
+
+        <!-- KIRI: FOTO -->
+        <div class="detail-left">
+          <div class="detail-photo-box">
+            <img
+              src="dompet hitam.jpg"
+              alt="Foto barang - Dompet hitam"
+              class="detail-photo"
+            />
+          </div>
+
+          <div class="detail-badges">
+            <span class="detail-type detail-type-lost">Barang hilang</span>
+            <span class="detail-category">Tas &amp; dompet</span>
+          </div>
+        </div>
+
+        <!-- KANAN: INFO LENGKAP -->
+        <div class="detail-right">
+          <header class="detail-header">
+            <h1 class="detail-title">Dompet Hitam</h1>
+            <span class="detail-status detail-status-pending">
+              Menunggu kecocokan
+            </span>
+          </header>
+
+          <p class="detail-desc">
+            Dompet kulit warna hitam, terdapat sedikit goresan di bagian pinggir,
+            berisi beberapa kartu identitas dan kartu ATM. Terakhir kali terlihat
+            setelah selesai kuliah di Gedung B.
+          </p>
+
+          <div class="detail-info-grid">
+            <div class="detail-info-item">
+              <p class="detail-info-label">Kategori</p>
+              <p class="detail-info-value">Tas &amp; dompet</p>
+            </div>
+            <div class="detail-info-item">
+              <p class="detail-info-label">Jenis laporan</p>
+              <p class="detail-info-value">Barang hilang</p>
+            </div>
+            <div class="detail-info-item">
+              <p class="detail-info-label">Lokasi hilang</p>
+              <p class="detail-info-value">Lobi Perpustakaan</p>
+            </div>
+            <div class="detail-info-item">
+              <p class="detail-info-label">Tanggal hilang</p>
+              <p class="detail-info-value">12 Mar 2025</p>
+            </div>
+            <div class="detail-info-item">
+              <p class="detail-info-label">Tanggal laporan</p>
+              <p class="detail-info-value">12 Mar 2025, 14:32</p>
+            </div>
+            <div class="detail-info-item">
+              <p class="detail-info-label">Terakhir diperbarui</p>
+              <p class="detail-info-value">13 Mar 2025, 09:10</p>
+            </div>
+          </div>
+
+          <!-- KONTAK DAN CHAT -->
+          <div class="detail-contact">
+            <div class="detail-contact-text">
+              <p class="detail-contact-title">Kontak & status komunikasi</p>
+              <p class="detail-contact-desc">
+                Laporan ini terhubung dengan akun pemilik. Kamu bisa menghubungi
+                pemilik atau penemu melalui <strong>chat internal</strong> tanpa
+                membagikan nomor pribadi secara langsung.
+              </p>
+              <p class="detail-contact-meta">
+                Pemilik: <strong>Mahasiswa Tel-U (disamarkan)</strong><br />
+                Metode: chat internal Found It
+              </p>
+            </div>
+
+            <div class="detail-contact-actions">
+
+              <!-- ⭐ SUDAH DIUBAH MENJADI LINK -->
+              <a href="chat.html" class="btn btn-primary detail-chat-btn">
+                💬 Chat Pemilik
+              </a>
+
+              <a href="chat.html" class="btn btn-secondary detail-chat-btn">
+                💬 Chat Penemu
+              </a>
+
+              <a href="dashboard.html" class="detail-back-link">
+                Kembali ke dashboard
+              </a>
+
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>

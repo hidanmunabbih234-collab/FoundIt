@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laporkan Barang Hilang – Found It</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="logo">
+        <span class="logo-mark">FI</span>
+        <div class="logo-text">
+          <span class="logo-title">Found It</span>
+          <span class="logo-subtitle">Smart Campus Lost &amp; Found</span>
+        </div>
+      </div>
+
+      <!-- ⭐ NAVBAR SUDAH DIBENARKAN -->
+      <nav class="nav">
+        <a href="index.html">Beranda</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="lapor.html" class="active">Laporkan Barang</a>
+        <a href="notifikasi.html">Notifikasi</a>
+        <a href="edu.html">Edukasi</a>
+        <a href="profile page.html">Profil</a>
+      </nav>
+    </header>
+
+    <!-- FORM LAPORAN -->
+    <main class="form-main">
+      <section class="form-card">
+        <header class="form-header">
+          <h1 class="form-title">Laporkan Barang Hilang</h1>
+          <p class="form-subtitle">
+            Isi detail barang hilang kamu dengan jelas. Laporan ini akan muncul di
+            <strong>Dashboard</strong> dan membantu sistem dalam <strong>auto-matching</strong>.
+          </p>
+        </header>
+
+        <!-- ⭐ FORM SUDAH DIARAHKAN KE dashboard.html -->
+        <form
+          class="lost-form"
+          action="dashboard.html"
+          method="get"
+          enctype="multipart/form-data"
+        >
+
+          <!-- Upload foto -->
+          <div class="form-group form-group-full">
+            <label class="form-label">Foto barang (opsional)</label>
+            <label class="file-input-label">
+              <span class="file-input-icon">📷</span>
+              <span class="file-input-text">Pilih foto dari perangkat</span>
+              <input type="file" name="foto_barang" accept="image/*" />
+            </label>
+            <p class="form-hint">
+              Format: JPG/PNG, maksimal sekitar 5 MB. Gunakan foto yang jelas.
+            </p>
+          </div>
+
+          <!-- Nama & deskripsi -->
+          <div class="form-group">
+            <label class="form-label" for="nama-barang">Nama barang</label>
+            <input
+              id="nama-barang"
+              type="text"
+              name="nama_barang"
+              placeholder="Contoh: Dompet hitam, Laptop, Earphone merah"
+              required
+            />
+          </div>
+
+          <div class="form-group form-group-full">
+            <label class="form-label" for="deskripsi-barang">Deskripsi barang</label>
+            <textarea
+              id="deskripsi-barang"
+              name="deskripsi_barang"
+              rows="3"
+              placeholder="Ciri-ciri barang, merek, warna, stiker, isi penting, dsb."
+              required
+            ></textarea>
+          </div>
+
+          <!-- Lokasi terakhir terlihat -->
+          <div class="form-group">
+            <label class="form-label" for="gedung">Lokasi (gedung)</label>
+            <select id="gedung" name="lokasi_gedung" required>
+              <option value="">Pilih gedung</option>
+              <option>FIT</option>
+              <option>FEB</option>
+              <option>FKS</option>
+              <option>FIK</option>
+              <option>GEDUNG MENTRAWU</option>
+              <option>TUCH</option>
+              <option>GKU</option>
+              <option>DANAU SITU TEKNO</option>
+              <option>BTP</option>
+              <option>ASRAMA PUTRA</option>
+              <option>ASRAMA PUTRI</option>
+              <option>SPORT CENTER</option>
+              <option>TULT</option>
+              <option>HOTEL LINGIAN</option>
+              <option>REKTORAT</option>
+              <option>GEDUNG CACUK</option>
+              <option>GSG</option>
+              <option>GEDUNG DAMAR</option>
+              <option>MASJID SYAMSUL ULUM</option>
+              <option>PASCASARJANA</option>
+              <option>TELKOMEDIKA</option>
+              <option>STUDENT CENTER</option>
+              <option>Lainnya</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="lokasi-detail">Detail lokasi</label>
+            <input
+              id="lokasi-detail"
+              type="text"
+              name="lokasi_detail"
+              placeholder="Contoh: Lobi lantai 1, dekat mesin ATM"
+              required
+            />
+          </div>
+
+          <!-- Tanggal hilang -->
+          <div class="form-group">
+            <label class="form-label" for="tanggal-hilang">Tanggal hilang</label>
+            <input
+              id="tanggal-hilang"
+              type="date"
+              name="tanggal_hilang"
+              required
+            />
+          </div>
+
+          <!-- Kontak pemilik -->
+          <div class="form-group">
+            <label class="form-label" for="kontak-pemilik">Kontak pemilik</label>
+            <input
+              id="kontak-pemilik"
+              type="text"
+              name="kontak_pemilik"
+              placeholder="Email / nomor WA / kontak lain yang bisa dihubungi"
+              required
+            />
+          </div>
+
+          <!-- Baris bawah: tombol -->
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary form-submit">
+              Kirim laporan
+            </button>
+
+            <!-- ⭐ BATAL SUDAH DIBUAT BENAR -->
+            <a href="dashboard.html" class="form-cancel-link">
+              Batal, kembali ke dashboard
+            </a>
+          </div>
+
+        </form>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>

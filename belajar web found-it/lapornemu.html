@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laporkan Barang Ditemukan – Found It</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="logo">
+        <span class="logo-mark">FI</span>
+        <div class="logo-text">
+          <span class="logo-title">Found It</span>
+          <span class="logo-subtitle">Smart Campus Lost &amp; Found</span>
+        </div>
+      </div>
+
+      <!-- ⭐ NAVBAR SUDAH DIBENARKAN -->
+      <nav class="nav">
+        <a href="index.html">Beranda</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="lapor.html">Barang Hilang</a>
+        <a href="lapor-ditemukan.html" class="active">Barang Ditemukan</a>
+        <a href="notifikasi.html">Notifikasi</a>
+        <a href="profile page.html">Profil</a>
+      </nav>
+    </header>
+
+    <!-- FORM LAPOR BARANG DITEMUKAN -->
+    <main class="form-main">
+      <section class="form-card">
+        <header class="form-header">
+          <h1 class="form-title">Laporkan Barang Ditemukan</h1>
+          <p class="form-subtitle">
+            Isi detail barang yang kamu temukan. Laporan ini akan membantu pemilik
+            menemukan barangnya, dan sistem akan menghubungkan melalui
+            <strong>dashboard</strong> &amp; <strong>chat internal</strong>.
+          </p>
+        </header>
+
+        <!-- ⭐ FORM SUDAH DIARAHKAN KE DASHBOARD -->
+        <form
+          class="found-form"
+          action="dashboard.html"
+          method="get"
+          enctype="multipart/form-data"
+        >
+
+          <!-- Upload foto -->
+          <div class="form-group form-group-full">
+            <label class="form-label">Foto barang (opsional)</label>
+            <label class="file-input-label">
+              <span class="file-input-icon">📷</span>
+              <span class="file-input-text">Pilih foto dari perangkat</span>
+              <input type="file" name="foto_barang_ditemukan" accept="image/*" />
+            </label>
+            <p class="form-hint">
+              Format: JPG/PNG, maksimal sekitar 5 MB. Gunakan foto yang jelas.
+            </p>
+          </div>
+
+          <!-- Lokasi ditemukan -->
+          <div class="form-group">
+            <label class="form-label" for="gedung-ditemukan">Lokasi ditemukan (gedung)</label>
+            <select id="gedung-ditemukan" name="lokasi_gedung_ditemukan" required>
+              <option value="">Pilih gedung</option>
+              <option>FIT</option>
+              <option>FEB</option>
+              <option>FKS</option>
+              <option>FIK</option>
+              <option>GEDUNG MENTRAWU</option>
+              <option>TUCH</option>
+              <option>GKU</option>
+              <option>DANAU SITU TEKNO</option>
+              <option>BTP</option>
+              <option>ASRAMA PUTRA</option>
+              <option>ASRAMA PUTRI</option>
+              <option>SPORT CENTER</option>
+              <option>TULT</option>
+              <option>HOTEL LINGIAN</option>
+              <option>REKTORAT</option>
+              <option>GEDUNG CACUK</option>
+              <option>GSG</option>
+              <option>GEDUNG DAMAR</option>
+              <option>MASJID SYAMSUL ULUM</option>
+              <option>PASCASARJANA</option>
+              <option>TELKOMEDIKA</option>
+              <option>STUDENT CENTER</option>
+              <option>Lainnya</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="lokasi-detail-ditemukan">Detail lokasi ditemukan</label>
+            <input
+              id="lokasi-detail-ditemukan"
+              type="text"
+              name="lokasi_detail_ditemukan"
+              placeholder="Contoh: Bawah meja dekat jendela lantai 2"
+              required
+            />
+          </div>
+
+          <!-- Kategori -->
+          <div class="form-group">
+            <label class="form-label" for="kategori-ditemukan">Kategori barang</label>
+            <select id="kategori-ditemukan" name="kategori_ditemukan" required>
+              <option value="">Pilih kategori</option>
+              <option>Tas &amp; dompet</option>
+              <option>Elektronik</option>
+              <option>Dokumen</option>
+              <option>Perlengkapan kuliah</option>
+              <option>Lainnya</option>
+            </select>
+          </div>
+
+          <!-- Deskripsi singkat -->
+          <div class="form-group form-group-full">
+            <label class="form-label" for="deskripsi-ditemukan">Deskripsi singkat</label>
+            <textarea
+              id="deskripsi-ditemukan"
+              name="deskripsi_ditemukan"
+              rows="3"
+              placeholder="Contoh: Tas kecil warna hitam, ada gantungan kunci merah, ditemukan di dekat tangga."
+              required
+            ></textarea>
+          </div>
+
+          <!-- Baris bawah: tombol -->
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary form-submit">
+              Kirim laporan barang ditemukan
+            </button>
+
+            <!-- ⭐ SUDAH DIUBAH MENJADI LINK CHAT -->
+            <a href="chat.html" class="btn btn-secondary form-chat">
+              Hubungi Pemilik (via chat internal)
+            </a>
+
+            <!-- ⭐ TOMBOl BATAL SUDAH BENAR -->
+            <a href="dashboard.html" class="form-cancel-link">
+              Batal, kembali ke dashboard
+            </a>
+          </div>
+
+        </form>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>

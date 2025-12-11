@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil Pengguna – Found It</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="logo">
+        <span class="logo-mark">FI</span>
+        <div class="logo-text">
+          <span class="logo-title">Found It</span>
+          <span class="logo-subtitle">Smart Campus Lost &amp; Found</span>
+        </div>
+      </div>
+
+      <!-- NAV dengan Profil sebagai active -->
+      <nav class="nav">
+        <a href="index.html">Beranda</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="notifikasi.html">Notifikasi</a>
+        <a href="profile page.html" class="active">Profil</a>
+      </nav>
+    </header>
+
+    <!-- PROFILE -->
+    <main class="profile-main">
+      <section class="profile-card">
+
+        <!-- HEADER PROFIL -->
+        <header class="profile-header">
+          <div class="profile-info">
+            <div class="profile-avatar">HM</div>
+            <div>
+              <h1 class="profile-name">Hidan Munabbih</h1>
+              <p class="profile-id">NIM: 104012300106</p>
+              <p class="profile-role">Mahasiswa Telkom University</p>
+            </div>
+          </div>
+          <button class="btn btn-light profile-edit-btn">
+            Edit profil
+          </button>
+        </header>
+
+        <!-- RINGKASAN -->
+        <section class="profile-summary">
+          <article class="profile-summary-item">
+            <p class="profile-summary-label">Total laporan</p>
+            <p class="profile-summary-value">8</p>
+            <p class="profile-summary-desc">Semua laporan barang hilang &amp; ditemukan.</p>
+          </article>
+
+          <article class="profile-summary-item">
+            <p class="profile-summary-label">Sedang diproses</p>
+            <p class="profile-summary-value">3</p>
+            <p class="profile-summary-desc">Menunggu kecocokan atau respon pihak lain.</p>
+          </article>
+
+          <article class="profile-summary-item">
+            <p class="profile-summary-label">Selesai</p>
+            <p class="profile-summary-value">5</p>
+            <p class="profile-summary-desc">Laporan sudah ditutup.</p>
+          </article>
+
+          <article class="profile-summary-item">
+            <p class="profile-summary-label">Barang kembali</p>
+            <p class="profile-summary-value">4</p>
+            <p class="profile-summary-desc">Barang yang sudah kembali ke pemilik.</p>
+          </article>
+        </section>
+
+        <!-- BARANG YANG PERNAH DILAPORKAN -->
+        <section class="profile-section">
+          <div class="profile-section-header">
+            <h2 class="profile-section-title">Barang yang pernah dilaporkan</h2>
+            <p class="profile-section-desc">
+              Riwayat semua laporan barang hilang &amp; ditemukan yang kamu buat.
+            </p>
+          </div>
+
+          <div class="profile-list">
+            <!-- Item 1 -->
+            <article class="profile-item-row">
+              <div class="profile-item-main">
+                <p class="profile-item-type profile-item-type-lost">Barang hilang</p>
+
+                <!-- ⭐ Sudah diganti ke detailbarang.html -->
+                <a href="detailbarang.html" class="profile-item-name">Dompet Hitam</a>
+
+                <p class="profile-item-meta">
+                  Lobi Perpustakaan • 12 Mar 2025
+                </p>
+              </div>
+              <div class="profile-item-status">
+                <span class="badge badge-pending">Menunggu kecocokan</span>
+              </div>
+            </article>
+
+            <!-- Item 2 -->
+            <article class="profile-item-row">
+              <div class="profile-item-main">
+                <p class="profile-item-type profile-item-type-found">Barang ditemukan</p>
+
+                <!-- ⭐ Sudah diganti -->
+                <a href="detailbarang.html" class="profile-item-name">Earphone Merah</a>
+
+                <p class="profile-item-meta">
+                  Kantin Tengah • 10 Mar 2025
+                </p>
+              </div>
+              <div class="profile-item-status">
+                <span class="badge badge-in-progress">Dalam proses</span>
+              </div>
+            </article>
+
+            <!-- Item 3 -->
+            <article class="profile-item-row">
+              <div class="profile-item-main">
+                <p class="profile-item-type profile-item-type-lost">Barang hilang</p>
+
+                <!-- ⭐ Sudah diganti -->
+                <a href="detailbarang.html" class="profile-item-name">Kartu KTM</a>
+
+                <p class="profile-item-meta">
+                  Koridor Gedung B • 05 Mar 2025
+                </p>
+              </div>
+              <div class="profile-item-status">
+                <span class="badge badge-done">Sudah kembali</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- RIWAYAT PENGEMBALIAN BARANG -->
+        <section class="profile-section">
+          <div class="profile-section-header">
+            <h2 class="profile-section-title">Riwayat pengembalian barang</h2>
+            <p class="profile-section-desc">
+              Barang-barang yang laporanmu sudah dinyatakan selesai dan kembali ke pemilik.
+            </p>
+          </div>
+
+          <div class="profile-history-list">
+
+            <article class="profile-history-item">
+              <div class="profile-history-main">
+                <p class="profile-history-name">Kartu KTM</p>
+                <p class="profile-history-meta">
+                  Kembali ke pemilik • 10 Mar 2025
+                </p>
+              </div>
+              <div class="profile-history-extra">
+                <p class="profile-history-label">Lokasi pengambilan</p>
+                <p class="profile-history-value">Pos Satpam Utama</p>
+              </div>
+            </article>
+
+            <article class="profile-history-item">
+              <div class="profile-history-main">
+                <p class="profile-history-name">Flashdisk 32GB</p>
+                <p class="profile-history-meta">
+                  Kembali ke pemilik • 03 Mar 2025
+                </p>
+              </div>
+              <div class="profile-history-extra">
+                <p class="profile-history-label">Lokasi pengambilan</p>
+                <p class="profile-history-value">Ruang TU Gedung A</p>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>

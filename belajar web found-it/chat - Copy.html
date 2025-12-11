@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat – Found It</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="logo">
+        <span class="logo-mark">FI</span>
+        <div class="logo-text">
+          <span class="logo-title">Found It</span>
+          <span class="logo-subtitle">Smart Campus Lost &amp; Found</span>
+        </div>
+      </div>
+
+      <!-- ⭐ NAVBAR SUDAH SESUAI REVISI -->
+      <nav class="nav">
+        <a href="index.html">Beranda</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="notifikasi.html">Notifikasi</a>
+        <a href="profile page.html">Profil</a>
+      </nav>
+    </header>
+
+    <!-- CHAT -->
+    <main class="chat-main">
+      <section class="chat-card">
+
+        <!-- HEADER CHAT -->
+        <header class="chat-header">
+          <div class="chat-item-info">
+            <p class="chat-item-label">Chat untuk laporan</p>
+            <h1 class="chat-item-title">Dompet Hitam</h1>
+            <p class="chat-item-meta">
+              Lobi Perpustakaan • Tas &amp; dompet
+            </p>
+          </div>
+          <div class="chat-partner-info">
+            <p class="chat-partner-label">Sedang chat dengan</p>
+            <p class="chat-partner-name">Penemu barang</p>
+            <span class="chat-status-dot"></span>
+          </div>
+        </header>
+
+        <!-- INFO KEAMANAN -->
+        <div class="chat-info">
+          <p class="chat-info-title">Chat internal Found It</p>
+          <p class="chat-info-text">
+            Percakapan ini bersifat pribadi antara pemilik &amp; penemu.
+            <strong>Nomor HP dan kontak pribadi tidak ditampilkan</strong>.
+            Semua komunikasi dilakukan melalui sistem Found It.
+          </p>
+        </div>
+
+        <!-- AREA CHAT -->
+        <div class="chat-body">
+          <!-- Pesan dari penemu -->
+          <div class="chat-message-row chat-left">
+            <div class="chat-avatar">P</div>
+            <div class="chat-bubble">
+              <p class="chat-name">Penemu</p>
+              <p class="chat-text">
+                Halo, saya menemukan dompet ini di dekat area lobi perpustakaan sekitar jam 10 pagi.
+              </p>
+              <p class="chat-time">13 Mar 2025 • 10:15</p>
+            </div>
+          </div>
+
+          <!-- Pesan dari pemilik -->
+          <div class="chat-message-row chat-right">
+            <div class="chat-bubble chat-bubble-own">
+              <p class="chat-name">Saya (Pemilik)</p>
+              <p class="chat-text">
+                Terima kasih sudah menginfokan. Apakah dompetnya bisa saya ambil di pos satpam?
+              </p>
+              <p class="chat-time">13 Mar 2025 • 10:18</p>
+            </div>
+          </div>
+
+          <!-- Pesan dari penemu -->
+          <div class="chat-message-row chat-left">
+            <div class="chat-avatar">P</div>
+            <div class="chat-bubble">
+              <p class="chat-name">Penemu</p>
+              <p class="chat-text">
+                Iya, sudah saya titipkan di pos satpam utama. Saya sudah tulis nama kamu di catatan mereka.
+              </p>
+              <p class="chat-time">13 Mar 2025 • 10:20</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- INPUT PESAN -->
+        <footer class="chat-footer">
+          <div class="chat-footer-note">
+            Pastikan tetap sopan dan jangan membagikan data sensitif seperti PIN ATM,
+            OTP, atau password.
+          </div>
+
+          <div class="chat-input-row">
+            <textarea
+              class="chat-input"
+              rows="2"
+              placeholder="Tulis pesan untuk pemilik/penemu..."
+            ></textarea>
+            <button class="btn btn-primary chat-send-btn">
+              Kirim
+            </button>
+          </div>
+
+          <!-- ⭐ LINK KEMBALI SUDAH DIBENERIN -->
+          <a href="detailbarang.html" class="chat-back-link">
+            ← Kembali ke halaman detail barang
+          </a>
+        </footer>
+
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>

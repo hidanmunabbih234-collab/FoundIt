@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard – Found It</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS utama -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="logo">
+        <span class="logo-mark">FI</span>
+        <div class="logo-text">
+          <span class="logo-title">Found It</span>
+          <span class="logo-subtitle">Smart Campus Lost &amp; Found</span>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">Beranda</a>
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="lapor.html">Laporkan Barang</a>
+        <a href="notifikasi.html">Notifikasi</a>
+        <a href="edu.html">Edukasi</a>
+        <a href="profile page.html">Profil</a>
+      </nav>
+    </header>
+
+    <!-- DASHBOARD -->
+    <main class="dashboard-main">
+
+      <!-- BARIS ATAS: JUDUL + PENCARIAN & FILTER -->
+      <section class="dash-header">
+        <div class="dash-title-block">
+          <h1 class="dash-title">Dashboard Pengguna</h1>
+          <p class="dash-subtitle">
+            Lihat dan kelola laporan <strong>barang hilang</strong> &amp; <strong>barang ditemukan</strong>
+            di lingkungan kampus.
+          </p>
+        </div>
+
+        <div class="dash-search-filter">
+          <div class="dash-search">
+            <span class="dash-search-icon">🔎</span>
+            <input
+              type="text"
+              placeholder="Cari barang (nama barang, lokasi, deskripsi)"
+            />
+          </div>
+
+          <div class="dash-filters">
+            <select>
+              <option>Semua gedung</option>
+              <option>Gedung A</option>
+              <option>Gedung B</option>
+              <option>Perpustakaan</option>
+              <option>Kantin</option>
+            </select>
+
+            <select>
+              <option>Semua kategori</option>
+              <option>Tas &amp; dompet</option>
+              <option>Elektronik</option>
+              <option>Dokumen</option>
+              <option>Lainnya</option>
+            </select>
+
+            <select>
+              <option>Semua tanggal</option>
+              <option>Hari ini</option>
+              <option>7 hari terakhir</option>
+              <option>30 hari terakhir</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- NOTIFIKASI & RINGKASAN STATUS -->
+      <section class="dash-summary">
+        <div class="dash-summary-cards">
+          <article class="summary-card">
+            <p class="summary-label">Laporan saya</p>
+            <p class="summary-value">6</p>
+            <p class="summary-desc">Total laporan yang kamu buat.</p>
+          </article>
+
+          <article class="summary-card summary-pending">
+            <p class="summary-label">Menunggu respon</p>
+            <p class="summary-value">2</p>
+            <p class="summary-desc">Perlu dicek atau di-update statusnya.</p>
+          </article>
+
+          <article class="summary-card summary-done">
+            <p class="summary-label">Selesai</p>
+            <p class="summary-value">4</p>
+            <p class="summary-desc">Barang sudah kembali ke pemilik.</p>
+          </article>
+        </div>
+
+        <div class="dash-notification">
+          <div class="notif-icon">🔔</div>
+          <div class="notif-text">
+            <p class="notif-title">Notifikasi status laporan</p>
+            <p class="notif-desc">
+              <strong>Dompet Hitam</strong> yang kamu laporkan kemarin
+              telah ditandai sebagai <strong>"Ditemukan di Pos Satpam"</strong>.
+            </p>
+          </div>
+          <a href="detailbarang.html" class="btn btn-light notif-btn">Lihat detail</a>
+        </div>
+      </section>
+
+      <!-- LIST BARANG HILANG & DITEMUKAN -->
+      <section class="dash-list">
+        <div class="dash-list-header">
+          <p>Daftar laporan barang</p>
+          <div class="dash-list-toggle">
+            <button class="chip chip-active">Semua</button>
+            <button class="chip">Barang hilang</button>
+            <button class="chip">Barang ditemukan</button>
+          </div>
+        </div>
+
+        <div class="dash-items">
+
+          <!-- CARD 1 -->
+          <article class="item-card-row">
+            <div class="item-main">
+              <div class="item-type item-lost">Barang hilang</div>
+              <h2 class="item-name">Dompet Hitam</h2>
+              <p class="item-meta">
+                Dilaporkan di <strong>Lobi Perpustakaan</strong> •
+                Kategori: <strong>Tas &amp; dompet</strong>
+              </p>
+            </div>
+            <div class="item-info">
+              <p class="item-label">Tanggal</p>
+              <p class="item-value">12 Mar 2025</p>
+            </div>
+            <div class="item-info">
+              <p class="item-label">Status</p>
+              <p class="item-value badge badge-pending">Menunggu kecocokan</p>
+            </div>
+            <div class="item-actions">
+              <a href="detailbarang.html" class="btn btn-light btn-small">Detail</a>
+            </div>
+          </article>
+
+          <!-- CARD 2 -->
+          <article class="item-card-row">
+            <div class="item-main">
+              <div class="item-type item-found">Barang ditemukan</div>
+              <h2 class="item-name">Earphone Merah</h2>
+              <p class="item-meta">
+                Ditemukan di <strong>Kantin Tengah</strong> •
+                Kategori: <strong>Elektronik</strong>
+              </p>
+            </div>
+            <div class="item-info">
+              <p class="item-label">Tanggal</p>
+              <p class="item-value">10 Mar 2025</p>
+            </div>
+            <div class="item-info">
+              <p class="item-label">Status</p>
+              <p class="item-value badge badge-in-progress">Dalam proses</p>
+            </div>
+            <div class="item-actions">
+              <a href="detailbarang.html" class="btn btn-light btn-small">Detail</a>
+              <a href="chat.html" class="btn btn-light btn-small">💬 Hubungi pemilik</a>
+            </div>
+          </article>
+
+          <!-- CARD 3 -->
+          <article class="item-card-row">
+            <div class="item-main">
+              <div class="item-type item-lost">Barang hilang</div>
+              <h2 class="item-name">Kartu KTM</h2>
+              <p class="item-meta">
+                Dilaporkan di <strong>Koridor Gedung B</strong> •
+                Kategori: <strong>Dokumen</strong>
+              </p>
+            </div>
+            <div class="item-info">
+              <p class="item-label">Tanggal</p>
+              <p class="item-value">05 Mar 2025</p>
+            </div>
+            <div class="item-info">
+              <p class="item-label">Status</p>
+              <p class="item-value badge badge-done">Sudah kembali</p>
+            </div>
+            <div class="item-actions">
+              <a href="detailbarang.html" class="btn btn-light btn-small">Lihat riwayat</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>
